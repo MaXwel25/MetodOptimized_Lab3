@@ -1,2 +1,5 @@
 ﻿  MetodOptimized_Lab3.cpp
+W:\University\C++ Programs\MetodOptimized\MetodOptimized_Lab3\MetodOptimized_Lab3\MetodOptimized_Lab3.cpp(41,13): warning C4566: символ, представленный универсальным именем символа "\u2202", невозможно представить в текущей кодовой странице (1251)
+W:\University\C++ Programs\MetodOptimized\MetodOptimized_Lab3\MetodOptimized_Lab3\MetodOptimized_Lab3.cpp(42,13): warning C4566: символ, представленный универсальным именем символа "\u2202", невозможно представить в текущей кодовой странице (1251)
+W:\University\C++ Programs\MetodOptimized\MetodOptimized_Lab3\MetodOptimized_Lab3\MetodOptimized_Lab3.cpp(73,13): warning C4566: символ, представленный универсальным именем символа "\u00B2", невозможно представить в текущей кодовой странице (1251)
   MetodOptimized_Lab3.vcxproj -> W:\University\C++ Programs\MetodOptimized\MetodOptimized_Lab3\x64\Debug\MetodOptimized_Lab3.exe
